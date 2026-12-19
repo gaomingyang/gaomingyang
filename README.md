@@ -4,10 +4,9 @@
 I'm a senior software engineer with 14 years in web development, excel in system architectural design and have experience taking projects from the ground up and optimizing them to support millions of users.
 
 Here are some of my side Projects:
-* [GeekTool](https://geektool.org)
-* [Drum Machine](https://drum-machine.gaomingyang.cn)
-* [Random Quote](https://quote.gaomingyang.cn)
-* [Todo List](https://todo.gaomingyang.cn)
+* [CanadaRadios](https://www.canadaradios.com)
+* [GeekTool](https://www.geektool.org)
+
 
 <!--
 这里比个人网站更适合作为技术方面的个人主页，利用github的影响权威性，精心设计这个页面。
